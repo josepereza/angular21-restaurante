@@ -1,0 +1,20 @@
+<section id="servicios" class="servicios-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">Unsere</span>
+      <h2 class="section-title">Leistungen</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="row g-4">
+      @for (servicio of servicios; track servicio.titulo) {
+        <div class="col-lg-3 col-md-6">
+          <div class="servicio-card">
+            <div class="servicio-icon">{{ servicio.icon }}</div>
+            <h3 class="servicio-titulo">{{ servicio.titulo }}</h3>
+            <p class="servicio-descripcion">{{ servicio.descripcion }}</p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

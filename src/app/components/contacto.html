@@ -1,0 +1,92 @@
+<section id="contacto" class="contacto-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">Kontakt</span>
+      <h2 class="section-title">Reservierung</h2>
+      <div class="section-divider"></div>
+      <p class="section-descripcion">
+        Reservieren Sie Ihren Tisch und erleben Sie unvergessliche kulinarische Momente.
+      </p>
+    </div>
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <div class="contacto-info">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-content">
+              <h4>Adresse</h4>
+              <p>Bahnhofstrasse 123<br>8001 Zürich, Schweiz</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-content">
+              <h4>Telefon</h4>
+              <p>+41 44 123 45 67</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-content">
+              <h4>E-Mail</h4>
+              <p>info@gourmethouse.ch</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">🕐</div>
+            <div class="info-content">
+              <h4>Öffnungszeiten</h4>
+              <p>Di-So: 11:00 - 23:00 Uhr<br>Mo: Ruhetag</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <form class="contacto-form" (ngSubmit)="onSubmit()">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="form-group">
+                <input type="text" [(ngModel)]="formulario.nombre" name="nombre" placeholder="Ihr Name" required />
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group">
+                <input type="email" [(ngModel)]="formulario.email" name="email" placeholder="Ihre E-Mail" required />
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group">
+                <input type="tel" [(ngModel)]="formulario.telefono" name="telefono" placeholder="Telefonnummer" />
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="form-group">
+                <select [(ngModel)]="formulario.personas" name="personas">
+                  <option [value]="1">1 Person</option>
+                  <option [value]="2">2 Personen</option>
+                  <option [value]="3">3 Personen</option>
+                  <option [value]="4">4 Personen</option>
+                  <option [value]="5">5 Personen</option>
+                  <option [value]="6">6+ Personen</option>
+                </select>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group">
+                <input type="date" [(ngModel)]="formulario.fecha" name="fecha" required />
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="form-group">
+                <textarea [(ngModel)]="formulario.mensaje" name="mensaje" rows="4" placeholder="Ihre Nachricht (optional)"></textarea>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn-submit">Reservierung Anfragen</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
