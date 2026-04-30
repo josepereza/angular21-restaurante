@@ -1,4 +1,5 @@
 # Restaurante
+creado con openrouter-minimax
 ![Vista previa del sitio](restaurante.png)
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.8.
 
